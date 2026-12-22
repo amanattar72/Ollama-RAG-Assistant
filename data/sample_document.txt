@@ -1,0 +1,84 @@
+Lakeside Community Science Center
+Visitor Guide
+
+Welcome
+
+The Lakeside Community Science Center is a public museum in Mapleford. Its mission is to help families, students, and curious visitors explore science through hands-on exhibits. This guide explains hours, tickets, memberships, exhibits, workshops, food, parking, and school visits. It is the only knowledge source used by the sample RAG application.
+
+The center was founded in 1998 by Dr. Elena Vasquez, a high school chemistry teacher who wanted a place where children could experiment without needing a perfect score. A planetarium was added in 2014 after a community fundraising campaign. The building sits beside the river, and the lobby windows look out on the walking path.
+
+Visitors often ask where to start. A good first stop is the lobby map, then the Tide Pool Lab on the ground floor, then the planetarium on the second floor. The Roof Garden is a pleasant last stop when it is open. Staff at the front desk can suggest a route that fits the time a family has available.
+
+Location and hours
+
+The street address is 418 Harbor Lane, Mapleford. The front desk phone number is (555) 014-2280. The email address for general questions is visit@lakesidescience.example.
+
+The center is open Tuesday through Friday from 9:00 AM to 5:00 PM. On Saturday and Sunday it is open from 10:00 AM to 6:00 PM. The center is closed all day on Monday.
+
+The center is also closed on December 24, December 25, December 26, and January 1. On the first Wednesday of each month, the center stays open until 8:00 PM for Community Science Night. Community Science Night admission is half price for adults and free for visitors age 18 and under.
+
+Last entry is 45 minutes before closing. The ticket desk stops selling tickets at that time, but visitors who are already inside may stay until closing. Coat racks in the lobby are free. The center does not offer overnight storage except for the paid lockers described later in this guide.
+
+Tickets and memberships
+
+General admission is 14 dollars for adults, 8 dollars for students and seniors, and free for children age 5 and under. A student ticket requires a current school identification card. A senior ticket starts at age 62.
+
+An individual membership costs 60 dollars per year. A family membership costs 110 dollars per year and covers two named adults and their children age 18 and under who live in the same household. A family membership includes four guest passes. Members do not pay daily admission. Memberships are sold at the front desk and cannot be purchased inside the exhibit halls.
+
+Members may bring one stroller and one small bag without using a locker. Replacement membership cards cost 5 dollars. Memberships renew on the anniversary of the purchase date, not on January 1. The front desk can look up a membership with the phone number used at signup.
+
+Planetarium
+
+The planetarium is on the second floor, next to the elevator. Shows start at 11:00 AM, 1:00 PM, and 3:00 PM. Each show lasts 35 minutes. Visitors should arrive 10 minutes early because the doors close when the show begins.
+
+Planetarium shows are not recommended for children under 4 years old because the room is dark and the sound is loud. There is no flash photography in the planetarium, and cell phones must be silenced. The Thursday 1:00 PM show is presented with open captions. Seating is first come, first served, and a same-day planetarium ticket is included with general admission.
+
+The current public show is called River of Stars. It tours constellations that are easy to see from Mapleford in the current season. The show does not cover rocket launches or spaceflight schedules. Those topics are not part of this visitor guide. Visitors who want a quieter experience can choose the Thursday captions show, which uses the same film at a slightly lower volume.
+
+Tide Pool Lab
+
+The Tide Pool Lab is a touch-tank room on the ground floor. It is open from 10:30 AM to 4:00 PM. On weekdays the lab is reserved for school groups from 9:00 AM to 10:15 AM, so public visitors cannot enter during that morning block.
+
+Visitors may touch animals only with two fingers and must wash their hands before and after. Staff will point out the sea stars, anemones, and hermit crabs. Food and drinks, including water bottles, are not allowed in the Tide Pool Lab. The lab closes early if a school group is still finishing a lesson, and the front desk posts the updated time on the lobby board.
+
+The Tide Pool Lab is staffed by two educators during public hours. They can help visitors tell a sea star from a brittle star. The lab does not lend animals, and it does not sell shells or dried specimens. A small sink is inside the door for the required hand washing.
+
+Roof Garden
+
+The Roof Garden is open from April through October when the weather is safe. It is closed during rain, lightning, or high wind, and it is closed for the whole winter season from November through March. The garden has container plants, a small solar panel display, and benches. There is no shade structure, so visitors should bring a hat on sunny days. The garden elevator is the same elevator that serves the planetarium.
+
+The solar panel display shows how much energy the panels made that day. It is a teaching display, not a power source for the building. Visitors may not pick plants or climb on the planter boxes. The garden gate locks 15 minutes before the center closes.
+
+Junior Inventor Lab
+
+The Junior Inventor Lab is a Saturday workshop for children ages 8 to 12. It costs 12 dollars in addition to admission. The workshop runs from 10:00 AM to 12:00 PM in Classroom B. Children build a simple machine and take it home.
+
+A parent or guardian must register the child by Thursday at 5:00 PM. Registration is handled at the front desk or by calling the front desk phone number, (555) 014-2280. Walk-in seats are offered only when a registered child does not arrive by 10:10 AM. The workshop is limited to 16 children. Closed-toe shoes are required. The Junior Inventor Lab does not run on holiday weekends when the center itself is closed.
+
+Classroom B is on the ground floor, down the hall from the cafe. Parents may wait in the lobby during the workshop, but seats inside Classroom B are for the registered children and one assisting educator. The project changes each month. In the current month the children build a hand-cranked cardboard lift. Supplies are included in the 12 dollar fee.
+
+Riverbend Cafe
+
+The Riverbend Cafe is on the ground floor near the lobby. It is open from 9:30 AM to 4:30 PM on days when the center is open. The cafe sells soup, sandwiches, coffee, and bottled water. Visitors may bring water bottles into the exhibit halls, but outside food is not allowed in the exhibit halls. Food purchased in the cafe must be eaten in the cafe or on the lobby benches.
+
+The cafe does not take reservations. On Community Science Night the cafe stays open until 7:30 PM. This guide does not list restaurants in the city of Mapleford. The cafe is the only food information included here. The cafe accepts the same payment methods as the ticket desk: cash and major credit cards. It does not accept membership guest passes as payment for food.
+
+Parking, lockers, and accessibility
+
+Parking is free in the Oak Street lot. The lot has 120 spaces. When the lot is full, overflow parking is allowed at Mapleford High School after 3:00 PM on weekends. Do not park in the high school lot on weekdays. The walk from the high school lot to the front door takes about 8 minutes.
+
+Lockers are beside the lobby restrooms. A locker costs 1 dollar, and the coin machine accepts quarters only. The center is not responsible for items left overnight. Lockers are emptied every evening after closing.
+
+Strollers are allowed in the exhibit halls and must be parked in the stroller bay inside the planetarium. Service animals are welcome. The building has an elevator, accessible restrooms on every floor, and wheelchair seating in the planetarium. A limited number of wheelchairs can be borrowed at the front desk at no cost. Visitors should call the front desk phone number, (555) 014-2280, if they want a wheelchair held for a specific arrival time.
+
+School groups
+
+Teachers should book school visits at least 3 weeks ahead. The school group price is 5 dollars per student. One adult chaperone is required for every eight students, and those required chaperones enter free. Extra adults pay the student price of 8 dollars.
+
+School groups enter through the east door, not the main lobby. The weekday Tide Pool Lab reservation from 9:00 AM to 10:15 AM is included when a teacher requests it on the booking form. Workshops for school groups are scheduled on weekday mornings and are separate from the Saturday Junior Inventor Lab.
+
+A teacher packet is emailed one week before the visit. It lists the east door meeting time, the chaperone ratio, and the lunch rule. School groups may eat bag lunches in Classroom C from 11:30 AM to 12:15 PM. Bag lunches are not allowed in the exhibit halls or the Tide Pool Lab. Classroom C is not open to the general public.
+
+A short note about this guide
+
+This guide includes only the facts in the sections above. It does not list hotel prices, bus routes, nearby restaurants, or private event rental fees. Questions about those topics cannot be answered from this document. If a detail is not written here, the front desk phone number (555) 014-2280 is the right place to ask in person, but this text file itself does not contain that extra information.
